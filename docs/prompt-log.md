@@ -37,3 +37,6 @@ User reported that the current voice felt artificial and requested an older, low
 
 ## Iteration 10 — Parallel development
 User delegated lessons to another developer. Model: ChatGPT GPT-6.2. Added three deterministic multi-round business simulations with disclosed assumptions, prediction, alternative comparisons, reflection and export; added classroom workshop and curriculum handoff. Existing curriculum unchanged. Engine arithmetic smoke tests and syntax checks passed. Browser testing pending; no live LLM.
+
+## Iteration 11 — Study tools
+User requested continuing platform work while another developer prepares lessons. Model: ChatGPT GPT-6.2. Added a curriculum retrieval coach, adaptive daily push and mistake journal. Cleared temporary case and chat data on account changes. Existing lessons unchanged. Live AI remains pending credentials, deployment access and budget controls. Syntax checked; full browser QA pending.

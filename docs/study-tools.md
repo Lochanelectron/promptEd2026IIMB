@@ -1,0 +1,4 @@
+# Study tools
+The offline tutor ranks existing lesson text by keyword overlap and returns a matched explanation, worked example and reflection question. It is not a generative AI or full semantic search. Daily push prioritizes unresolved mistakes, due items and new questions. The mistake journal uses existing attempt counters; recovered means the most recent attempt was correct. Daily completion uses existing progress JSON. No additional database tables or paid model calls are needed.
+
+Future live AI pilot: configure a server-only gateway credential, restricted budget, authenticated user allowlist, durable request quota, and reviewed server-side curriculum retrieval. Do not expose provider credentials in browser code. No live model access is configured. Test in browser and verify auth before rollout.
