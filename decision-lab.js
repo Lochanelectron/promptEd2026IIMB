@@ -1,5 +1,5 @@
 (()=>{"use strict";
-const E=window.OogDecisionEngine;if(!E)return;const quick=lab,facultyBase=faculty;let game=null;
+const E=window.OogDecisionEngine;if(!E)return;const quick=lab,facultyBase=faculty;let game=null;window.addEventListener('oog-account-change',()=>{game=null});
 const $=id=>document.getElementById(id),money=n=>(n<0?"−":"")+"₹"+Math.abs(n).toLocaleString("en-IN"),bind=(id,fn)=>{$(id).onclick=fn};
 function motion(){if(window.gsap&&!matchMedia("(prefers-reduced-motion: reduce)").matches)gsap.fromTo(app.querySelectorAll(".case-hero,.case-card,.case-metrics"),{opacity:0,y:10},{opacity:1,y:0,duration:.42,stagger:.06,ease:"power2.out",clearProps:"opacity,transform"})}
 function hero(title,sub,tag="Decision lab"){return '<div class="case-hero"><div class="eyebrow">'+tag+'</div><h1>'+title+'</h1><p>'+sub+'</p></div>'}
