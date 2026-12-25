@@ -1,0 +1,15 @@
+# Product brief — MBA Compass
+## Problem and audience
+First-year MBA and business students often know definitions but need structured opportunities to retrieve, connect and apply them to decisions. This is a design hypothesis to test, not a validated finding.
+## Design
+Learn → recall → apply → explain → revisit. A mastery path rather than points or lives. Provide optional consistency cues, never restrict access after mistakes.
+## Learning objectives
+Calculate contribution and break-even; interpret cash flow, customer acquisition, demand, and process constraints; explain strategic and people-management trade-offs; evaluate a decision under transparent assumptions.
+## Differentiation
+Connect micro-lessons to integrated managerial scenarios. The prototype's cafe case links finance, marketing, economics and operations. Future AI tutor should ask for reasoning before hints, challenge assumptions, and clearly separate facts from generated scenarios.
+## Assessment and pilot
+Use parallel pre/post questions, record first-attempt accuracy separately from practice, and use a rubric for written justification (concept accuracy, calculation, trade-offs, assumptions). Conduct a small voluntary pilot with students and a faculty reviewer. Report sample size, actual results and limitations; do not invent feedback.
+## Technical decision
+Dependency-free static prototype first, local browser state; later add authenticated backend and server-side model integration only if needed. No live AI is implemented. All lesson and case material is AI-generated draft content.
+## Competition deliverables
+Working hosted link and source ZIP, demo <=3 minutes, concept note PDF <=2 pages, teaching note PDF <=2 pages, prompt log Word document. Record genuine prompts, model and refinements during development.

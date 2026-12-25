@@ -1,0 +1,21 @@
+# MBA Compass (working title)
+An education-first, AI-assisted MBA learning prototype for PromptEd 2026. Learn concepts, retrieve knowledge, practice mistakes, and apply concepts to business decisions.
+
+## Run
+Open index.html in a modern browser or serve the root folder with `python -m http.server 8000` and visit localhost:8000. No install, account, API key or network required. Static hosting is supported; no hosted URL has been configured yet.
+
+## Current prototype
+- Six subject paths, 12 micro-lessons and 36 authored multiple-choice questions with explanations.
+- Six-item foundation diagnostic, unlimited practice, deterministic spaced review and local progress.
+- Interactive fictional campus cafe price/advertising simulation with transparent arithmetic.
+- Classroom activity guide and anonymous local progress export.
+- Responsive interface; no punitive gamification.
+- Generated with ChatGPT (GPT-6.2); draft material requires instructor review. No live LLM calls yet.
+
+## Next development
+1. Validate curriculum, question difficulty, accessibility and simulation against faculty feedback.
+2. Add server-side AI tutor (Socratic hints, grounded in reviewed curriculum), case generation with constraints and rubric-based formative feedback. Never place an API key in browser code.
+3. Add richer item types, more modules, longitudinal mastery metrics, optional accounts and classroom assignments with consent and access controls.
+4. Pilot with learners, collect actual anonymized feedback, fix issues, and prepare the required concept note, teaching note, prompt log, demo video and source ZIP.
+
+See docs/product-brief.md and docs/prompt-log.md. This is not a completed or validated competition submission.
