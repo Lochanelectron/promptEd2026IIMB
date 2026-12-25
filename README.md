@@ -11,7 +11,7 @@ I use ChatGPT (GPT-6.2) as an AI-assisted development partner. Another developer
 
 ## What I have built
 - Ten subject paths, 40 introductory lessons, 120 multiple-choice questions, a foundation diagnostic and six numerical exercises.
-- A winding checkpoint trail, guidebooks, flashcards, spaced review, a mistake journal and adaptive daily practice.
+- A winding checkpoint trail, guidebooks, flashcards, spaced review, a mistake journal, adaptive daily practice and a searchable question bank with comprehensive practice tests.
 - A cinematic red-and-gold welcome screen, GSAP motion, accessible reduced-motion settings and responsive layouts.
 - Master Oogway as a wise, humorous study companion, with original educational dialogue and short attributed film excerpts.
 - Browser read-aloud controls and a selectable, slower mentor-style voice.

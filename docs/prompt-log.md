@@ -46,3 +46,6 @@ I asked ChatGPT (GPT-6.2) to organize my repository writings in first person rat
 
 ## Iteration 13 — Curriculum integration
 I reviewed my co-developer's PR #1 (saivignesh22) with ChatGPT GPT-6.2. I accepted the 24 additional lessons and 72 MCQs, taking the prototype to 40 lessons and 120 questions across ten subjects. I retained every original lesson and its question ordering, as well as the current root platform modules. I excluded redundant copies of the app under docs/ to preserve a single source of truth. I checked curriculum structure, answer indices, stable IDs and JavaScript syntax; browser deployment and faculty validation remain pending. Vercel requested authorization for the fork commit; that requires the account owner's dashboard approval.
+
+## Iteration 14 — Rough prototype preparation
+I asked ChatGPT GPT-6.2 to continue ahead of my rough prototype submission. I added a dedicated question bank with subject, lesson, search and progress filters, individual question attempts, configurable practice lengths and a 40-question cross-unit practice test. I reused the existing assessment and progress engine and left all 120 questions unchanged. I prepared a concise demo checklist. Syntax and curriculum counts checked; full browser testing and end-to-end authentication remain pending.
