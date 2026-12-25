@@ -1,4 +1,4 @@
-# Business Beetle (working title)
+# Oog way's business (working title)
 An education-first, AI-assisted MBA learning prototype for PromptEd 2026. Learn concepts, retrieve knowledge, practice mistakes, and apply concepts to business decisions.
 
 ## Run
@@ -23,7 +23,7 @@ Open index.html in a modern browser or serve the root folder with `python -m htt
 
 See docs/product-brief.md and docs/prompt-log.md. This is not a completed or validated competition submission.
 ### Christmas UI iteration
-The default learning screen is a winding checkpoint trail. GSAP is optionally loaded from a pinned CDN URL for entrance animation; CSS animations and all learning functions work without it. The mascot is an unnamed animated SVG. No BB logo yet.
+The default learning screen is a winding checkpoint trail. GSAP is optionally loaded from a pinned CDN URL for entrance animation; CSS animations and all learning functions work without it. The mascot is an unnamed animated SVG. No logo yet.
 
 ## Iteration 4 — Master Oogway and connector fix
-Participant requested replacing the dung beetle with Master Oogway in a flat 2D style (supplied reference), using wise/funny study dialogue and short authentic film quotations, and fixing dotted connector overlap with unit banners. Model: ChatGPT GPT-6.2. Implemented hand-authored SVG, distinct attributed movie quote action and original educational dialogue, and measured within-unit connector geometry with clipping and banner stacking. No official artwork or affiliation claimed; third-party character rights should be reviewed before submission. Business Beetle name retained. JavaScript syntax checked, browser QA pending.
+Participant requested replacing the dung beetle with Master Oogway in a flat 2D style (supplied reference), using wise/funny study dialogue and short authentic film quotations, and fixing dotted connector overlap with unit banners. Model: ChatGPT GPT-6.2. Implemented hand-authored SVG, distinct attributed movie quote action and original educational dialogue, and measured within-unit connector geometry with clipping and banner stacking. No official artwork or affiliation claimed; third-party character rights should be reviewed before submission. Oog way's business name retained. JavaScript syntax checked, browser QA pending.
