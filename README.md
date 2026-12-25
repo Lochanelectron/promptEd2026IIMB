@@ -3,14 +3,14 @@
 
 I am building an education-first MBA learning platform for PromptEd 2026. My idea is to bring Duolingo's approachable learning experience to business and management studies, while putting understanding, revision and managerial decision-making ahead of points and rewards.
 
-I use ChatGPT (GPT-6.2) as an AI-assisted development partner. Another developer is preparing expanded lesson content, which I plan to integrate separately. I have kept the current curriculum intact during platform development.
+I use ChatGPT (GPT-6.2) as an AI-assisted development partner. Another developer is preparing expanded lesson content, which I plan to integrate separately. I have integrated the first expanded curriculum contribution while preserving all existing lesson and question IDs.
 
 ## Try the prototype
 - [Website](https://prompted2026iimb.vercel.app) — my expected Vercel production URL; the latest deployment has not been independently verified.
 - Locally, serve the repository with `python -m http.server 8000` and open `http://localhost:8000`. Core learning features require no account or paid model key; CDN-based animation, cloud authentication and some speech voices require internet access.
 
 ## What I have built
-- Ten subject paths, 16 introductory lessons, 48 multiple-choice questions, a foundation diagnostic and six numerical exercises.
+- Ten subject paths, 40 introductory lessons, 120 multiple-choice questions, a foundation diagnostic and six numerical exercises.
 - A winding checkpoint trail, guidebooks, flashcards, spaced review, a mistake journal and adaptive daily practice.
 - A cinematic red-and-gold welcome screen, GSAP motion, accessible reduced-motion settings and responsive layouts.
 - Master Oogway as a wise, humorous study companion, with original educational dialogue and short attributed film excerpts.
