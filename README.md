@@ -33,3 +33,6 @@ Read-aloud uses browser speech synthesis. Email magic-link login and cloud sync 
 
 ## Welcome experience
 A cinematic, responsive welcome cover offers email sign-in or temporary guest study. Guest progress is held in page memory only and disappears on reload/exit; signed-in progress remains in the dedicated Supabase project. The original cover uses GSAP timeline sequencing, a CSS fallback, and reduced-motion handling. Main screen uses viewport-triggered reveals and subtle desktop pointer motion. No mandatory animation delay.
+
+## Multi-round Decision Lab
+Three fictional cases, market shocks, profit/cash outcomes, reflection and explicit report export. Only completion counts sync. Run engine tests with `node tests/decision-engine.test.cjs`. Curriculum developer handoff: `docs/lesson-integration.md`.

@@ -34,3 +34,6 @@ User requested a slow, cool animated cover with sign in/continue as guest (progr
 
 ## Iteration 9 — Wise elder narration
 User reported that the current voice felt artificial and requested an older, low-pitched, softer, wise mentor voice. Model: ChatGPT GPT-6.2. Ranked higher-quality English voices and suitable male voices, tuned rate/pitch by available voice quality, added a preview, and reset the narrator preference to the new default. Browser audio remains device-dependent; no exact character voice clone. Syntax checked; playback not independently verified.
+
+## Iteration 10 — Parallel development
+User delegated lessons to another developer. Model: ChatGPT GPT-6.2. Added three deterministic multi-round business simulations with disclosed assumptions, prediction, alternative comparisons, reflection and export; added classroom workshop and curriculum handoff. Existing curriculum unchanged. Engine arithmetic smoke tests and syntax checks passed. Browser testing pending; no live LLM.
