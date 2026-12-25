@@ -30,3 +30,6 @@ Participant requested replacing the dung beetle with Master Oogway in a flat 2D 
 
 ## Optional narration and accounts
 Read-aloud uses browser speech synthesis. Email magic-link login and cloud sync are configured against the dedicated Supabase project; email delivery and redirect testing remain pending. See [setup guide](docs/auth-and-audio-setup.md).
+
+## Welcome experience
+A cinematic, responsive welcome cover offers email sign-in or temporary guest study. Guest progress is held in page memory only and disappears on reload/exit; signed-in progress remains in the dedicated Supabase project. The original cover uses GSAP timeline sequencing, a CSS fallback, and reduced-motion handling. Main screen uses viewport-triggered reveals and subtle desktop pointer motion. No mandatory animation delay.

@@ -28,3 +28,6 @@ User asked for voice dictating study blocks/questions and Supabase email login t
 
 ## Iteration 7 — connector captions and Supabase connection
 User supplied a screenshot of dots crossing lesson captions and authorized dedicated project qlysuywoyvfbkqvqykke. Model: ChatGPT GPT-6.2. Increased checkpoint spacing, added opaque caption backing, and draw each segment only between the prior caption bottom and next checkpoint top. Applied progress schema to the dedicated database, confirmed RLS and grants and no security advisor lints, and committed public client configuration only. Auth dashboard redirects and actual email delivery remain untested.
+
+## Iteration 8 — Animated welcome and guest policy
+User requested a slow, cool animated cover with sign in/continue as guest (progress not saved) and responsive main-page animations inspired by GSAP. Implemented a cinematic red/gold scene with Oogway, floating petals, staggered timeline reveals, animated entry and viewport-triggered unit reveals. Guest progress now stays in memory only; older local progress is not automatically imported. Existing authenticated progress sync remains. Referenced GSAP timeline documentation https://gsap.com/docs/v3/GSAP/gsap.timeline()/ and responsive animation patterns. Original implementation, no copied template. Syntax checked; browser and email flow remain to be tested.

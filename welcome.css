@@ -1,0 +1,26 @@
+/* Welcome scene and responsive motion — original implementation using GSAP timelines. */
+body.welcome-pending>header,body.welcome-pending>main,body.welcome-pending>footer,body.welcome-pending>.mascot-dock{visibility:hidden}
+body.welcome-pending{overflow:hidden}
+.welcome-screen{position:fixed;inset:0;z-index:12;overflow:auto;isolation:isolate;background:radial-gradient(ellipse at 79% 35%,#a92d44 0%,transparent 46%),linear-gradient(130deg,#4c1024,#861a34 55%,#68132a);color:#fff6e8;display:grid;align-items:center;min-height:100dvh}
+.welcome-screen[hidden]{display:none}.welcome-screen::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,#230c1c4d)}
+.welcome-inner{width:min(1200px,100%);margin:auto;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:34px;padding:clamp(24px,6vw,86px);position:relative;z-index:2}
+.welcome-brand{display:inline-flex;align-items:center;gap:9px;border:1px solid #ffe8c144;background:#ffe7c512;padding:7px 13px;border-radius:30px;letter-spacing:.7px;font-size:12px;font-weight:750;color:#ffdeb1;margin-bottom:25px}
+.welcome-title{font-size:clamp(44px,6.8vw,92px);font-weight:900;letter-spacing:-.065em;line-height:.98;margin:0 0 22px;color:#fff6e8}.welcome-title span{display:block;color:#ffd28b}
+.welcome-copy{font-size:clamp(16px,2vw,21px);max-width:490px;color:#f9d7d4;line-height:1.55;margin:0 0 24px}
+.welcome-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:420px}
+.welcome-actions button{width:100%;text-align:center;border-radius:14px;padding:15px 20px;font-weight:850;letter-spacing:.15px;background:#ffdb99;color:#61152b;box-shadow:0 5px 0 #bd8449;border:1px solid #ffe9c0}
+.welcome-actions .guest{background:transparent;color:#fff6e8;border:1px solid #ffe3cb79;box-shadow:0 4px 0 #4b1024}
+.welcome-note{font-size:13px;color:#ffe3d8;margin:0;line-height:1.45}.welcome-status{font-size:12px;color:#ffe6ba;min-height:1.4em}
+.welcome-art{position:relative;min-height:380px;display:grid;place-items:center;align-content:center;isolation:isolate}
+.welcome-moon{position:absolute;width:min(90%,410px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 38%,#ffe0a3,#eaa15b);opacity:.9;box-shadow:0 0 70px #ffbe7860;z-index:-1;top:4%}
+.welcome-orbit{position:absolute;width:95%;aspect-ratio:1;border:1px solid #ffe0aa40;border-radius:50%;top:0;z-index:-1;transform:rotate(-18deg) scaleY(.85)}
+.welcome-character{width:min(100%,420px);filter:drop-shadow(0 14px 22px #340d1a66);position:relative;z-index:1;transform:translateY(0)}.welcome-character svg{width:100%;height:auto;display:block}
+.welcome-quote{position:relative;margin-top:-5px;z-index:2;text-align:center;background:#4b1026cf;border:1px solid #ffdebb42;border-radius:17px;padding:15px 20px;max-width:370px;backdrop-filter:blur(8px);color:#fff5e4}.welcome-quote p{font-size:18px;font-weight:700;margin:0 0 5px}.welcome-quote small{color:#f7c6ad}
+.welcome-scenery{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}.welcome-hills{position:absolute;bottom:-3px;width:100%;height:36%;opacity:.65}.welcome-petal{position:absolute;display:block;width:11px;height:7px;background:#ffd1bc;border-radius:85% 10% 85% 15%;opacity:.55;top:var(--top);left:var(--left);animation:welcome-drift var(--duration) ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes welcome-drift{from{translate:0 0;rotate:-25deg}to{translate:28px 54px;rotate:65deg}}
+.welcome-fallback .welcome-reveal{animation:welcome-reveal 1.05s cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--reveal-delay,0s)}
+@keyframes welcome-reveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.welcome-pending .account-blocking{z-index:21}.account-panel{z-index:30}
+body:not(.welcome-pending) .trail-mascot .oogway-motion{transition:translate .5s ease;translate:var(--mentor-x,0px) var(--mentor-y,0px)}
+@media(max-width:780px){.welcome-inner{grid-template-columns:1fr;gap:8px;padding:25px 24px 34px;max-width:520px}.welcome-art{min-height:0;order:-1;padding-top:7px}.welcome-character{width:min(68%,260px)}.welcome-moon{width:min(67%,240px);top:0}.welcome-orbit{width:min(73%,270px);top:-2%}.welcome-quote{display:none}.welcome-brand{margin-bottom:12px}.welcome-title{font-size:clamp(42px,10vw,65px);margin-bottom:14px}.welcome-copy{font-size:16px;margin-bottom:18px}.welcome-actions{max-width:none}.welcome-actions button{padding:13px}.welcome-hills{height:25%}}
+@media(prefers-reduced-motion:reduce){.welcome-petal,.welcome-fallback .welcome-reveal{animation:none!important}.welcome-character{transform:none!important}}
