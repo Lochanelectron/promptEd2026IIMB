@@ -1,4 +1,4 @@
-# Product brief — MBA Compass
+# Product brief — Business Beetle
 ## Problem and audience
 First-year MBA and business students often know definitions but need structured opportunities to retrieve, connect and apply them to decisions. This is a design hypothesis to test, not a validated finding.
 ## Design
@@ -13,3 +13,5 @@ Use parallel pre/post questions, record first-attempt accuracy separately from p
 Dependency-free static prototype first, local browser state; later add authenticated backend and server-side model integration only if needed. No live AI is implemented. All lesson and case material is AI-generated draft content.
 ## Competition deliverables
 Working hosted link and source ZIP, demo <=3 minutes, concept note PDF <=2 pages, teaching note PDF <=2 pages, prompt log Word document. Record genuine prompts, model and refinements during development.
+## Mascot design
+Viola Broski is a dung beetle based on the participant's rough sketch. The ball represents challenging work, and the repeated pushes represent cumulative learning. The companion offers contextual hints, encouraging feedback and next-step navigation, without guilt, punitive streaks or blocked access. Classroom-friendly default line: Big problems. Small pushes. The user's informal character motto is retained in the prompt log. No BB logo has been finalized.

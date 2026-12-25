@@ -9,3 +9,7 @@ The user supplied screenshots of PromptEd 2026 requirements and a repository lin
 Output: initial product direction, static prototype, draft curriculum, assessment questions and deterministic scenario.
 Design refinements within this initial response: replace punitive hearts/XP with unlimited attempts and provisional mastery; use transparent case arithmetic instead of invented AI forecasts; distinguish first-attempt accuracy and review performance; explicitly disclose absence of live AI and faculty validation.
 No external user testing or feedback yet. Future iterations must record actual prompts, models, observed output, changes and rationale. This Markdown file is a working log; final competition requirement is Word format.
+## Iteration 2 — 2026-12-25
+Model: ChatGPT GPT-6.2.
+User prompt: “continue, similarly like duo duck, i want a mascot that makes the whole this interactive and fun. so we choose ? dung beetle viola broski. motivation ? \"ik its shit but i can move a hill with my toes\".” User requested renaming to Business Beetle and deferring the BB logo. A rough beetle-and-ball sketch was supplied.
+Refinement: implemented an original SVG mascot from the sketch concept, reduced-motion support, contextual hints, motivation and next-step navigation. Used a classroom-friendly public-facing motto while retaining the original creative inspiration here. Expanded the course set, added recall flashcards and numerical drills. Coaching remains rule-based; no live model calls. No actual learner feedback yet.
