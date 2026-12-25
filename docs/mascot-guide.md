@@ -1,11 +1,5 @@
-# the unnamed dung beetle — character guide
-Business Beetle's dung beetle is inspired by the participant's sketch: a determined little beetle pushing a ball larger than itself. The mascot's job is to support learning, not distract from it.
+# Master Oogway — prototype mascot guide
 
-- Original informal motto: “ik its shit but i can move a hill with my toes”.
-- Classroom-facing motto: “Big problems. Small pushes.”
-- Voice: dry humour, supportive, concise, not infantilizing. No guilt or shame, no threatening notifications.
-- Behaviour: offer a concept hint before an answer; acknowledge errors as information; celebrate reasoning rather than points; recommend the next lesson.
-- Art: charcoal-black shell, exaggerated muscular arms, brown ball, expressive eyes; simple vector motion with reduced-motion support. This is provisional character art, not the BB logo.
-- Future: optional casual dialogue preference, more expressions, accessible motion toggle, and live AI tutor with faculty-reviewed context and explicit disclosure.
+The participant replaced the provisional dung beetle with Master Oogway from Kung Fu Panda, using a supplied flat 2D reference for visual direction. The app includes a hand-authored SVG interpretation, subtle breathing, and a wisdom button. Funny but wise, calm, supportive and never punitive. Original study-coaching lines are separate from short attributed movie excerpts.
 
-Mascot name remains undecided. The earlier phrase was a misunderstanding.
+Movie excerpts verified against https://www.imdb.com/title/tt0441773/characters/nm0453641/ and https://www.quotes.net/movies/kung_fu_panda_%282008%29_13551. Master Oogway is a third-party character; no affiliation or license is claimed. Obtain appropriate permissions or substitute an original tortoise before a public competition submission if required. Product name remains Business Beetle; BB logo is deferred.

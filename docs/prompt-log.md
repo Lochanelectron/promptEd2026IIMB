@@ -16,3 +16,6 @@ Refinement: implemented an original SVG mascot from the sketch concept, reduced-
 
 ## Iteration 3 — 2026-12-25
 User clarified “viola broski” was an expression, not the mascot name. Requested Christmas red, winding round checkpoints like the supplied Duolingo screenshot, a muscular black beetle with a cute funny face, and GSAP-inspired hover animation. Implemented red theme, round open-access lesson and review checkpoints, guidebooks, redesigned vector character, spring hover/press states and optional GSAP entry animations with reduced-motion handling. The original informal motto remains in the character guide. No BB logo yet. Syntax checked; live browser testing pending.
+
+## Iteration 4 — Master Oogway and connector fix
+Participant requested replacing the dung beetle with Master Oogway in a flat 2D style (supplied reference), using wise/funny study dialogue and short authentic film quotations, and fixing dotted connector overlap with unit banners. Model: ChatGPT GPT-6.2. Implemented hand-authored SVG, distinct attributed movie quote action and original educational dialogue, and measured within-unit connector geometry with clipping and banner stacking. No official artwork or affiliation claimed; third-party character rights should be reviewed before submission. Business Beetle name retained. JavaScript syntax checked, browser QA pending.
