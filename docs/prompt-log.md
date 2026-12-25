@@ -25,3 +25,6 @@ User requested changing Business Beetle to “Oog way's business”. Updated vis
 
 ## Iteration 6 — narration and account sync
 User asked for voice dictating study blocks/questions and Supabase email login to track progress. Model: ChatGPT GPT-6.2. Added browser read-aloud controls and selectable generic mentor-style narration, not a movie voice clone. Prepared passwordless Supabase email sign-in, separate guest data, revision-based cloud progress sync and user-owned RLS schema. Dedicated project not yet selected; no live DB or email tests. No API secrets committed.
+
+## Iteration 7 — connector captions and Supabase connection
+User supplied a screenshot of dots crossing lesson captions and authorized dedicated project qlysuywoyvfbkqvqykke. Model: ChatGPT GPT-6.2. Increased checkpoint spacing, added opaque caption backing, and draw each segment only between the prior caption bottom and next checkpoint top. Applied progress schema to the dedicated database, confirmed RLS and grants and no security advisor lints, and committed public client configuration only. Auth dashboard redirects and actual email delivery remain untested.
