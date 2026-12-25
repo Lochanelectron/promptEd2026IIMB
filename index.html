@@ -43,7 +43,9 @@ button.secondary{box-shadow:0 3px 0 #efdee2}nav button{box-shadow:none}button:ac
 @keyframes oogway-sparkle{50%{opacity:.35;transform:scale(.78)}}
 @media(prefers-reduced-motion:reduce){.oogway-motion *{animation:none!important}}
 
-</style></head><body><header><div class="brand">Oog way's <span>business</span></div><nav id="nav" aria-label="Main navigation"></nav></header><main id="app"></main><footer>PromptEd prototype • AI-assisted draft content • No personal data collected</footer>
+
+.extra-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 18px}.extra-toolbar button{font-size:13px;padding:8px 12px}.extra-toolbar select{max-width:100%;padding:7px;border:1px solid var(--line);border-radius:8px;background:white;font:inherit;font-size:13px;color:var(--ink)}.extra-toolbar .audio-status{font-size:12px;color:var(--muted);width:100%}.account-entry{font-size:13px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}.account-entry button{padding:8px 13px}.sync-label{color:var(--muted);font-size:12px}.account-panel{max-width:460px;width:calc(100% - 28px);border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:0 20px 70px #49212c40;color:var(--ink)}.account-panel::backdrop{background:#33232b66}.account-panel input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;margin:8px 0 14px}.account-panel .row{gap:8px}.account-panel p{overflow-wrap:anywhere}.account-panel button{margin:4px 0}.account-panel .notice{background:var(--light);border-radius:10px;padding:10px}.account-panel [hidden]{display:none!important}.account-panel .sub{font-size:13px}.account-blocking{position:fixed;inset:0;background:#fffaf7d9;z-index:20;display:grid;place-items:center;padding:20px}.account-blocking[hidden]{display:none}.account-blocking div{background:white;padding:25px;border:1px solid var(--line);border-radius:20px;max-width:360px;text-align:center}.account-panel form button:disabled{cursor:wait}
+</style></head><body><header><div class="brand">Oog way's <span>business</span></div><nav id="nav" aria-label="Main navigation"></nav></header><main id="app"></main><footer>PromptEd prototype • AI-assisted draft content • Guest learning works locally · optional account sync when configured</footer>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
 <script>
 const courses=[
@@ -140,4 +142,4 @@ function animateTrail(){if(!window.gsap||window.matchMedia("(prefers-reduced-mot
 const goBase=go;go=function(page){goBase(page);if(page!=="learn"&&window.gsap&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches)window.gsap.fromTo(app.children,{opacity:0,y:10},{opacity:1,y:0,duration:.32,ease:"power2.out",clearProps:"opacity,transform"})};
 mascotMount();
 go('learn');
-</script></body></html>
+</script><script src="auth-config.js"></script><script src="learning-extras.js"></script></body></html>

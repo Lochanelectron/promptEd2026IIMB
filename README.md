@@ -27,3 +27,6 @@ The default learning screen is a winding checkpoint trail. GSAP is optionally lo
 
 ## Iteration 4 — Master Oogway and connector fix
 Participant requested replacing the dung beetle with Master Oogway in a flat 2D style (supplied reference), using wise/funny study dialogue and short authentic film quotations, and fixing dotted connector overlap with unit banners. Model: ChatGPT GPT-6.2. Implemented hand-authored SVG, distinct attributed movie quote action and original educational dialogue, and measured within-unit connector geometry with clipping and banner stacking. No official artwork or affiliation claimed; third-party character rights should be reviewed before submission. Oog way's business name retained. JavaScript syntax checked, browser QA pending.
+
+## Optional narration and accounts
+Read-aloud uses browser speech synthesis. Email magic-link login and cloud sync are prepared but disabled pending dedicated Supabase configuration. See [setup guide](docs/auth-and-audio-setup.md).

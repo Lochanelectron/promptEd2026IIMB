@@ -22,3 +22,6 @@ Participant requested replacing the dung beetle with Master Oogway in a flat 2D 
 
 ## Iteration 5 — Product rename
 User requested changing Business Beetle to “Oog way's business”. Updated visible branding, browser title, progress export filename and current documentation while preserving existing local progress and historical prompt records. Model: ChatGPT GPT-6.2.
+
+## Iteration 6 — narration and account sync
+User asked for voice dictating study blocks/questions and Supabase email login to track progress. Model: ChatGPT GPT-6.2. Added browser read-aloud controls and selectable generic mentor-style narration, not a movie voice clone. Prepared passwordless Supabase email sign-in, separate guest data, revision-based cloud progress sync and user-owned RLS schema. Dedicated project not yet selected; no live DB or email tests. No API secrets committed.
