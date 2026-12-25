@@ -49,3 +49,6 @@ I reviewed my co-developer's PR #1 (saivignesh22) with ChatGPT GPT-6.2. I accept
 
 ## Iteration 14 — Rough prototype preparation
 I asked ChatGPT GPT-6.2 to continue ahead of my rough prototype submission. I added a dedicated question bank with subject, lesson, search and progress filters, individual question attempts, configurable practice lengths and a 40-question cross-unit practice test. I reused the existing assessment and progress engine and left all 120 questions unchanged. I prepared a concise demo checklist. Syntax and curriculum counts checked; full browser testing and end-to-end authentication remain pending.
+
+## Navigation polish
+I noticed the Tutor tab did not share the red hover highlight and active state of the other tabs. With ChatGPT's assistance, I moved Tutor into the common navigation routing and standardized the hover, focus and selected styles. Syntax checked; browser verification pending.
