@@ -3,27 +3,42 @@
 "use strict";
 const synth = window.speechSynthesis;
 let spoken = null, speechGeneration = 0;
-const voicePref = "oog-voice-uri";
+// Use a fresh preference key so the new narrator is selected by default.
+const voicePref = "oog-wise-mentor-voice-v2";
 function savedVoice(){try{return localStorage.getItem(voicePref)||""}catch{return ""}}
-function voices(){return synth ? synth.getVoices().filter(v=>/^en(?:-|_)/i.test(v.lang)) : []}
-function chooseVoice(){const all=voices();return all.find(v=>v.voiceURI===savedVoice())||all.find(v=>/Daniel|George|Arthur|David|Mark|Thomas/i.test(v.name))||all.find(v=>/^en[-_]IN/i.test(v.lang))||all[0]}
+function voices(){return synth ? synth.getVoices().filter(v=>/^en(?:[-_]|$)/i.test(v.lang)) : []}
+const mentorNames=/\b(Thomas|Arthur|Daniel|George|Guy|Ryan|Davis|Andrew|Brian|Eric|Christopher|Steffan|William|Graham|Oliver|Alex|Fred|David|Mark|Aaron|Rishi|Prabhat|Ravi|James|Matthew|Roger|Richard|Peter|Tom)\b/i;
+const warmNames=/\b(Thomas|Arthur|Daniel|George|Guy|Ryan|Davis|Andrew|Brian|Graham|Richard|Peter)\b/i;
+const highQuality=/\b(natural|neural|premium|enhanced|studio|wavenet)\b/i;
+function voiceRank(v){
+ const n=v.name||"",male=mentorNames.test(n)||/\bmale\b/i.test(n)&&!/\bfemale\b/i.test(n);
+ return (male?60:0)+(warmNames.test(n)?14:0)+(highQuality.test(n)?45:0)+(/\b(online|google)\b/i.test(n)?8:0)+(/^en[-_]GB/i.test(v.lang)?5:0)+(/^en[-_]IN/i.test(v.lang)?3:0)+(v.default?1:0)-(/\b(compact|espeak|novelty|robot|whisper|bells)\b/i.test(n)?35:0)
+}
+function rankedVoices(){return voices().sort((a,b)=>voiceRank(b)-voiceRank(a))}
+function chooseVoice(){const all=rankedVoices();return all.find(v=>v.voiceURI===savedVoice())||all[0]}
+function voiceProfile(v){
+ // Excessive downward pitch shifting makes conventional synthetic voices sound hollow.
+ const natural=v&&highQuality.test(v.name||"");
+ const knownMale=v&&mentorNames.test(v.name||"");
+ return {rate:natural?.84:.79,pitch:natural?.88:knownMale?.77:.72,volume:.92};
+}
 function statusAudio(t){document.querySelectorAll(".audio-status").forEach(e=>e.textContent=t)}
 function stopSpeech(){speechGeneration++;if(synth)synth.cancel();spoken=null;statusAudio("")}
 function narrate(text){
  if(!synth||!window.SpeechSynthesisUtterance){statusAudio("Read aloud is not supported on this browser.");return}
  stopSpeech();const token=speechGeneration;
  const clean=String(text).replace(/₹\s*([\d,.]+)/g,"$1 rupees").replace(/\bCAC\b/g,"customer acquisition cost").replace(/\bINR\b/g,"Indian rupees").replace(/\bUSD\b/g,"US dollars").replace(/÷/g," divided by ").replace(/×/g," times ").replace(/−/g," minus ").replace(/%/g," percent ");
- const u=new SpeechSynthesisUtterance(clean);const v=chooseVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-IN";u.rate=.87;u.pitch=.83;
+ const u=new SpeechSynthesisUtterance(clean);const v=chooseVoice();if(v){u.voice=v;u.lang=v.lang}else u.lang="en-GB";const profile=voiceProfile(v);u.rate=profile.rate;u.pitch=profile.pitch;u.volume=profile.volume;
  spoken=u;u.onstart=()=>{if(token===speechGeneration)statusAudio("Reading aloud…")};u.onend=()=>{if(token===speechGeneration){spoken=null;statusAudio("Finished reading.")}};u.onerror=e=>{if(token===speechGeneration){spoken=null;statusAudio(e.error==="canceled"||e.error==="interrupted"?"Stopped.":"Audio unavailable. Try another voice or browser.")}};
  try{synth.speak(u)}catch{statusAudio("Unable to start audio.")}
 }
-function refreshVoices(){document.querySelectorAll(".voice-select").forEach(sel=>{const existing=savedVoice();sel.replaceChildren(new Option("Mentor voice (automatic)",""));voices().forEach(v=>sel.add(new Option(v.name+" · "+v.lang,v.voiceURI)));sel.value=Array.from(sel.options).some(o=>o.value===existing)?existing:""})}
+function refreshVoices(){document.querySelectorAll(".voice-select").forEach(sel=>{const existing=savedVoice();sel.replaceChildren(new Option("Wise elder · "+(rankedVoices()[0]?.name||"automatic"),""));rankedVoices().forEach(v=>sel.add(new Option(v.name+" · "+v.lang,v.voiceURI)));sel.value=Array.from(sel.options).some(o=>o.value===existing)?existing:""})}
 if(synth)synth.addEventListener("voiceschanged",refreshVoices);
 function audioControls(target,label,textFn){if(!target||!synth||target.querySelector(".extra-toolbar"))return;const bar=document.createElement("div");bar.className="extra-toolbar";
  const read=document.createElement("button");read.type="button";read.className="secondary";read.textContent="🔊 "+label;read.onclick=()=>narrate(textFn());
  const stop=document.createElement("button");stop.type="button";stop.className="secondary";stop.textContent="■ Stop";stop.onclick=stopSpeech;
  const sel=document.createElement("select");sel.className="voice-select";sel.setAttribute("aria-label","Narration voice");sel.onchange=()=>{try{localStorage.setItem(voicePref,sel.value)}catch{}};
- const status=document.createElement("span");status.className="audio-status";status.setAttribute("role","status");bar.append(read,stop,sel,status);const heading=target.querySelector("h1,h2,h3");if(heading)heading.after(bar);else target.prepend(bar);refreshVoices();
+ const status=document.createElement("span");status.className="audio-status";status.setAttribute("role","status");const preview=document.createElement("button");preview.type="button";preview.className="secondary";preview.textContent="Preview voice";preview.onclick=()=>narrate("Patience, young manager. A great decision begins with a little wisdom. Take your time, and think carefully.");bar.append(read,stop,sel,preview,status);const heading=target.querySelector("h1,h2,h3");if(heading)heading.after(bar);else target.prepend(bar);refreshVoices();
 }
 const originalOpen=openLesson;openLesson=function(id){stopSpeech();originalOpen(id);const l=lessons.find(x=>x.id===id);audioControls(app.querySelector(".card"),"Read lesson",()=>[l.title,"Learning objective. "+l.goal,"Core concept. "+l.concept,"Worked example. "+l.example].join(". "))};
 const originalQuestion=renderQuestion;renderQuestion=function(){stopSpeech();originalQuestion();const x=session.items[session.pos];audioControls(app.querySelector(".card"),"Read question",()=>x.q[0]+". "+x.q[1].map((a,i)=>"Option "+String.fromCharCode(65+i)+". "+a).join(". "))};

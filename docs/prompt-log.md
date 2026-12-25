@@ -31,3 +31,6 @@ User supplied a screenshot of dots crossing lesson captions and authorized dedic
 
 ## Iteration 8 — Animated welcome and guest policy
 User requested a slow, cool animated cover with sign in/continue as guest (progress not saved) and responsive main-page animations inspired by GSAP. Implemented a cinematic red/gold scene with Oogway, floating petals, staggered timeline reveals, animated entry and viewport-triggered unit reveals. Guest progress now stays in memory only; older local progress is not automatically imported. Existing authenticated progress sync remains. Referenced GSAP timeline documentation https://gsap.com/docs/v3/GSAP/gsap.timeline()/ and responsive animation patterns. Original implementation, no copied template. Syntax checked; browser and email flow remain to be tested.
+
+## Iteration 9 — Wise elder narration
+User reported that the current voice felt artificial and requested an older, low-pitched, softer, wise mentor voice. Model: ChatGPT GPT-6.2. Ranked higher-quality English voices and suitable male voices, tuned rate/pitch by available voice quality, added a preview, and reset the narrator preference to the new default. Browser audio remains device-dependent; no exact character voice clone. Syntax checked; playback not independently verified.

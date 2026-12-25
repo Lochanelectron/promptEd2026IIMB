@@ -16,3 +16,6 @@ Read lesson, question (including choices), guidebook, flashcard, and quiz feedba
 
 ## Testing status
 JavaScript syntax checked. Project is active. RLS is enabled, three ownership policies are installed, anon SELECT is denied, and the security advisor returned no lints. Cross-user runtime testing, auth redirect settings, email delivery and browser playback are not yet verified.
+
+### Wise elder narration tuning
+The default voice now ranks English natural/neural/enhanced voices and suitable male narrator voices above basic synthetic options where the device exposes them. It uses a measured pace and moderated low pitch, with different settings for high-quality voices versus standard voices to avoid harsh digital pitch shifting. A Preview voice button allows comparisons. A new preference key applies the new default without changing learning data. Browser speech synthesis cannot guarantee an elderly male timbre on every device; a consistent studio-quality generic elder voice would require an external speech provider. No movie actor voice clone is used.
