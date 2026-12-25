@@ -1,21 +1,21 @@
-# Email login and read-aloud setup
+# My authentication and narration setup
 
 ## Current status
-Frontend account flow, voice controls and SQL schema are committed. Dedicated project qlysuywoyvfbkqvqykke is configured in the frontend. Database migration has been applied and RLS/grants verified. Email redirect settings and actual delivery still require verification.
+I connected my frontend to the dedicated Supabase project `qlysuywoyvfbkqvqykke`. The progress schema in `supabase/setup.sql` has already been applied; it should not be rerun. Database checks confirmed RLS, three ownership policies, authenticated access, no anonymous SELECT access and no security advisor lints. I have not yet verified cross-user runtime isolation, email redirects, delivery or browser playback.
 
-## Supabase configuration
-1. Create/select a dedicated project in the appropriate organization (confirm any cost).
-2. The schema in `supabase/setup.sql` has already been applied to the dedicated project; do not rerun it. It creates a user-owned progress table with explicit grants and row-level security policies. Test with two separate accounts before opening access.
-3. Enable Email authentication; use the Magic Link template (default). Set Site URL to the verified production origin and add the exact callback URL to Authentication > URL Configuration. For this prototype, the expected origin is https://prompted2026iimb.vercel.app; verify it first. Configure custom SMTP for real learners: Supabase's built-in email service is restricted and rate-limited.
-4. Put only the project URL and publishable key in `auth-config.js`. Never expose secret or service-role keys. Redeploy.
-5. Test sign-in via email link, persistence after reload, two-device sync, conflict handling, sign-out, and cross-user RLS isolation. Account progress is separate from temporary in-memory guest progress; no automatic upload or guest import. Guest progress disappears on refresh or exit. Older stored guest data is not read or erased. Concurrent updates are detected using revision checks; manual export/load is offered on conflict. Unsaved changes are held in memory; sign-out blocks on pending saves. This is formative progress, not tamper-proof grading.
-6. Provide a privacy notice before a real student pilot, including retention, deletion requests and consent.
+## My remaining authentication checklist
+1. Confirm the production Vercel origin (currently expected to be https://prompted2026iimb.vercel.app).
+2. Set that origin as the Supabase Site URL and allow the exact callback URL under Authentication > URL Configuration. Confirm email authentication and the magic-link template.
+3. Configure custom SMTP before inviting real learners, because Supabase's built-in service is restricted and rate-limited.
+4. Keep only the project URL and publishable key in `auth-config.js`; never commit service-role or secret keys.
+5. Test email sign-in, reload persistence, two-device sync, conflicts, sign-out and RLS isolation using two test accounts.
+6. Provide an appropriate privacy notice covering data retention, consent and deletion requests before the pilot.
 
-## Narration
-Read lesson, question (including choices), guidebook, flashcard, and quiz feedback buttons use browser speech synthesis. The default selects an available English voice with a slower rate and lower pitch; users may choose another installed voice. This is a generic mentor-style voice, not the original actor or a voice clone. Speech is user-initiated and stops when navigating. Voice availability and pronunciation vary across browsers; test Chrome, Edge, Safari and mobile. Some device voices may use their platform's online speech service.
+I keep account progress separate from temporary guest progress. Guest progress exists in page memory only; it is not automatically uploaded or restored. Older browser-stored guest data is not read or erased. Revision checks detect concurrent cloud updates, and the interface offers export/load options on conflict. Unsaved changes stay in memory; sign-out blocks on pending saves. I use these records for formative learning, not tamper-proof grading.
 
-## Testing status
-JavaScript syntax checked. Project is active. RLS is enabled, three ownership policies are installed, anon SELECT is denied, and the security advisor returned no lints. Cross-user runtime testing, auth redirect settings, email delivery and browser playback are not yet verified.
+## My narration design
+I added read-aloud controls to lessons, questions and choices, guidebooks, flashcards and feedback. I use browser speech synthesis with user-initiated playback and cancellation when navigating.
 
-### Wise elder narration tuning
-The default voice now ranks English natural/neural/enhanced voices and suitable male narrator voices above basic synthetic options where the device exposes them. It uses a measured pace and moderated low pitch, with different settings for high-quality voices versus standard voices to avoid harsh digital pitch shifting. A Preview voice button allows comparisons. A new preference key applies the new default without changing learning data. Browser speech synthesis cannot guarantee an elderly male timbre on every device; a consistent studio-quality generic elder voice would require an external speech provider. No movie actor voice clone is used.
+I prefer a slower, softer and deeper elder-style narrator. I rank available natural/neural/enhanced English voices and suitable male voices, tune pitch and rate, and provide a Preview voice button. I use a separate preference key for the updated default so learning data is unaffected.
+
+The speech is not a clone of the movie actor. I cannot guarantee an elderly male timbre across devices, and some platform voices may use an online service. I still need to test playback across Chrome, Edge, Safari and mobile. A more consistent studio-quality generic mentor voice would require an external speech provider.
